@@ -1,0 +1,36 @@
+.footer {
+    padding: 1.5rem 0;
+    background-color: var(--white);
+    border-top: 1px solid #eee;
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.footerContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.links {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.links a {
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: var(--primary-color);
+}
+
+@media (max-width: 600px) {
+    .footerContent {
+        flex-direction: column;
+        text-align: center;
+    }
+}

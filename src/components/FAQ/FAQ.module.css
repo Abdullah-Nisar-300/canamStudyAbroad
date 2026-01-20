@@ -1,0 +1,39 @@
+.faq {
+    padding: 4rem 0;
+    background-color: var(--white);
+}
+
+.faqList {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faqItem {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 1rem;
+}
+
+.question {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 1rem 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.question:hover,
+.question.active {
+    color: var(--primary-color);
+}
+
+.answer {
+    padding-bottom: 1rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}

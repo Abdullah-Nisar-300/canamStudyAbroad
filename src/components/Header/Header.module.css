@@ -1,0 +1,36 @@
+.header {
+    padding: 0.5rem 0;
+    background-color: var(--white);
+    border-bottom: 1px solid #eee;
+}
+
+.headerContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logoImg {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-dark);
+}
+
+.icon {
+    color: var(--primary-color);
+}
+
+.contactText {
+    font-weight: 400;
+}
+
+.phoneNumber {
+    font-weight: 700;
+}
